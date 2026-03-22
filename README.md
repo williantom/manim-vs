@@ -37,13 +37,11 @@ This workspace is based on the ManimGL / `manimlib` style codebase rather than t
 - `--preview-at`: captures a single frame at a target scene time
 - `--preview-open`: opens the captured single image after saving
 - `--preview-range start,end`: opens a window, plays the selected range, then stops on the end frame
-- After range playback finishes, press `r` to replay the selected range again
 - `s` saves the currently displayed frame into `videos/previews/`
 
 - `--preview-at`：在指定场景时间抓取单帧图片
 - `--preview-open`：抓图后直接打开该单张图片
 - `--preview-range start,end`：打开窗口，仅播放指定时间区间，并停在区间末帧
-- 区间播放结束后，可按 `r` 重播该区间
 - `s` 可将当前显示帧保存到 `videos/previews/`
 
 ## Installation / 安装
@@ -129,7 +127,6 @@ Behavior:
 - The scene runs forward normally once
 - Frames inside the selected time range are captured on a fixed time grid
 - After construction, preview playback uses only those cached frames
-- `r` replays the cached range
 - `;` toggles loop replay
 - `s` saves the currently shown cached frame
 - If the selected range is too short or contains no captured frame, nothing is replayed
@@ -138,7 +135,6 @@ Behavior:
 - 场景先按正常顺序运行一遍
 - 只在选定时间区间内，按固定时间网格抓取预览帧
 - 构建结束后，预览播放只使用这些缓存帧
-- `r` 可重播该缓存区间
 - `;` 可切换循环重播
 - `s` 可保存当前缓存帧
 - 若时间段太短或未抓到帧，则不会执行回放
